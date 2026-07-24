@@ -1,0 +1,6 @@
+{
+  "appHost": {
+    "path": "ai-dev-day-2026-demo.AppHost/ai-dev-day-2026-demo.AppHost.csproj"
+  },
+  "channel": "stable"
+}

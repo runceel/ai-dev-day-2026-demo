@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ai-dev-day-2026-demo.AppHost/ai-dev-day-2026-demo.AppHost.csproj" />
+  <Project Path="ai-dev-day-2026-demo.Server/ai-dev-day-2026-demo.Server.csproj" />
+  <Project Path="frontend/frontend.esproj">
+    <Build />
+  </Project>
+</Solution>
